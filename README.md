@@ -2,17 +2,17 @@
 
 <div align="center">
 
-**â‹†.Ëš Scroll-reactive geometry for the open web â‹†.Ëš**
+**. Scroll-reactive geometry for the open web .**
 
 A layered study in direction, velocity, pointer depth and readable motion.
 
-[Features](#-what-is-inside) Â· [Install](#-quick-start) Â· [Customize](#-make-it-yours) Â· [Scripts](#-scripts)
+[Features](#-what-is-inside)  [Install](#-quick-start)  [Customize](#-make-it-yours)  [Scripts](#-scripts)
 
 </div>
 
 ![Lattice Drift preview](./public/social-card.svg)
 
-## âœ®â‹†Ë™ What is inside
+## What is inside
 
 Lattice Drift is a single-page React project built around one continuous visual field. The wheel drives vertical and horizontal movement, pointer position shifts the scene in depth, and the layout stays readable when motion is reduced or unavailable.
 
@@ -25,7 +25,7 @@ Lattice Drift is a single-page React project built around one continuous visual 
 - **Production static server** with cache and security headers
 - **TypeScript, ESLint and GitHub Actions** checks
 
-## â‹†Ëšê©œï½¡ Quick start
+## Quick start
 
 ### Requirements
 
@@ -78,7 +78,7 @@ HOST=0.0.0.0 PORT=8080 npm run start
 > npm run start
 > ```
 
-## â”€â”€â”€â”€à­¨à§â”€â”€â”€â”€ Scripts
+## Scripts
 
 | Command | Purpose |
 |---|---|
@@ -90,47 +90,47 @@ HOST=0.0.0.0 PORT=8080 npm run start
 | `npm run start` | Serves the built `dist/` directory |
 | `npm run preview` | Opens Vite's local build preview |
 
-## â•°â”ˆâ¤ How motion is organized
+## How motion is organized
 
 ```text
 Pointer + wheel input
-        â”‚
-        â”œâ”€â”€ Lenis â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ smooth position, speed, direction
-        â”‚                              â”‚
-        â”œâ”€â”€ GSAP ScrollTrigger â”€â”€â”€â”€â”€â”€â”€â”€â”¼â”€â”€ pinned rail + reveal timelines
-        â”‚                              â”‚
-        â””â”€â”€ motionState â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”´â”€â”€ Three.js render loop
+|
++-- Lenis -------------------------- smooth position, speed, direction
+|
++-- GSAP ScrollTrigger ------------- pinned rail + reveal timelines
+|
++-- motionState -------------------- Three.js render loop
 ```
 
 `motionState` is intentionally small and mutable. The WebGL loop reads the latest values directly, which avoids triggering React renders for every wheel tick or animation frame.
 
 The Three.js field uses `InstancedMesh`: dozens of pieces share one geometry and one material while their matrices are updated in place.
 
-## âœ¶ Project map
+## Project map
 
 ```text
 lattice-drift/
-â”œâ”€â”€ .github/workflows/ci.yml    # install, check and production build
-â”œâ”€â”€ public/                     # icon, social card and manifest
-â”œâ”€â”€ scripts/
-â”‚   â”œâ”€â”€ clean.mjs               # removes generated output
-â”‚   â””â”€â”€ serve.mjs               # small production static server
-â”œâ”€â”€ src/
-â”‚   â”œâ”€â”€ components/             # page sections and motion systems
-â”‚   â”œâ”€â”€ lib/motionState.ts      # shared input values
-â”‚   â”œâ”€â”€ App.tsx
-â”‚   â”œâ”€â”€ main.tsx
-â”‚   â””â”€â”€ styles.css
-â”œâ”€â”€ .env.example
-â”œâ”€â”€ .npmrc                    # public npm registry and install defaults
-â”œâ”€â”€ eslint.config.js
-â”œâ”€â”€ index.html
-â”œâ”€â”€ package.json
-â”œâ”€â”€ tsconfig.json
-â””â”€â”€ vite.config.ts
+|-- .github/workflows/ci.yml    # install, check and production build
+|-- public/                     # icon, social card and manifest
+|-- scripts/
+|   |-- clean.mjs               # removes generated output
+|   +-- serve.mjs               # small production static server
+|-- src/
+|   |-- components/             # page sections and motion systems
+|   |-- lib/motionState.ts      # shared input values
+|   |-- App.tsx
+|   |-- main.tsx
+|   +-- styles.css
+|-- .env.example
+|-- .npmrc                      # public npm registry and install defaults
+|-- eslint.config.js
+|-- index.html
+|-- package.json
+|-- tsconfig.json
++-- vite.config.ts
 ```
 
-## â‹†.Ëš Make it yours
+## . Make it yours
 
 ### Change the palette
 
@@ -216,7 +216,7 @@ Released under the [MIT License](./LICENSE).
 
 <div align="center">
 
-**âœ¶ Built to move without getting in the reader's way. âœ¶**
+** Built to move without getting in the reader's way. **
 
 Decorative symbols used in this README were selected from the [EmojiDB copy-and-paste collection](https://emojidb.org/kopyala-yap%C4%B1%C5%9Ft%C4%B1r-emojis).
 
