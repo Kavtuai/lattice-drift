@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#0d0f10"/>
+  <circle cx="950" cy="160" r="320" fill="none" stroke="#66f8b7" stroke-opacity=".28" stroke-width="2"/>
+  <circle cx="950" cy="160" r="210" fill="none" stroke="#c7b8ff" stroke-opacity=".4" stroke-width="2"/>
+  <path d="M760 420c120-180 270-270 410-250" fill="none" stroke="#ff785a" stroke-opacity=".6" stroke-width="3"/>
+  <g fill="#66f8b7">
+    <path d="M890 103 925 124 912 162 870 160 859 124Z"/>
+    <path d="M1020 276 1058 295 1049 338 1005 343 984 306Z" opacity=".72"/>
+    <path d="M800 310 830 326 822 359 787 362 773 333Z" opacity=".48"/>
+  </g>
+  <text x="84" y="114" fill="#66f8b7" font-family="Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="5">SCROLL STUDY / 01</text>
+  <text x="78" y="295" fill="#f2efe6" font-family="Arial, sans-serif" font-size="104" font-weight="600" letter-spacing="-6">Lattice</text>
+  <text x="78" y="398" fill="#f2efe6" font-family="Georgia, serif" font-size="116" font-style="italic" letter-spacing="-7">Drift.</text>
+  <text x="84" y="526" fill="#aaa79f" font-family="Arial, sans-serif" font-size="26">Scroll-reactive geometry for the open web.</text>
+</svg>

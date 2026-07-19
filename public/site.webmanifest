@@ -1,0 +1,17 @@
+{
+  "name": "Lattice Drift",
+  "short_name": "Lattice Drift",
+  "description": "A scroll-reactive geometry study.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0d0f10",
+  "theme_color": "#0d0f10",
+  "icons": [
+    {
+      "src": "/mark.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
