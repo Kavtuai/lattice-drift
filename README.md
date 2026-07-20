@@ -1,4 +1,4 @@
-# Lattice Drift
+# Lattice Drift 3D Animation Site Template
 
 <div align="center">
 
